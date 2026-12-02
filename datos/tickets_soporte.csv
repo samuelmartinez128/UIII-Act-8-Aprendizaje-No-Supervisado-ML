@@ -1,0 +1,13 @@
+Ticket_ID,Minutos_Resolucion,Interacciones_Chat,Nivel_Soporte
+SUP-001,5,2,Nivel 1 - Password
+SUP-002,8,3,Nivel 1 - Acceso
+SUP-003,6,2,Nivel 1 - Password
+SUP-004,10,3,Nivel 1 - Correo
+SUP-005,480,25,Nivel 3 - Bug Core
+SUP-006,600,30,Nivel 3 - Caída
+SUP-007,540,28,Nivel 3 - Servidor
+SUP-008,720,35,Nivel 3 - Bug Core
+SUP-009,60,8,Nivel 2 - Red
+SUP-010,75,10,Nivel 2 - Software
+SUP-011,55,7,Nivel 2 - Impresora
+SUP-012,80,9,Nivel 2 - Red
